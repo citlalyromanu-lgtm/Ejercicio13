@@ -1,0 +1,46 @@
+body {
+    background-color: #fce4ec;
+}
+
+.caja-calculos {
+    max-width: 600px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.card-custom {
+    background-color: #f3e5f5;
+    border: 1px solid #ce93d8;
+    border-radius: 15px;
+}
+
+.titulo-caja {
+    border: 2px solid #ab47bc;
+    padding: 15px;
+    display: inline-block;
+    margin-bottom: 20px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #e1bee7;
+    color: #4a148c;
+}
+
+.texto-morado {
+    color: rebeccapurple;
+}
+
+.texto-rosa {
+    color: deeppink;
+}
+
+.btn-lila {
+    background-color: #ba68c8;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-lila:hover {
+    background-color: #ab47bc;
+    color: white;
+}

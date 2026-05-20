@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cálculos Varios - PCRU</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-danger-subtle d-flex justify-content-center pt-5">
+
+<div class="container" style="max-width: 600px;">
+    <div class="card shadow-sm border-danger-subtle rounded-4">
+        <div class="card-body p-4 text-center">
+
+            <div class="border border-danger border-2 rounded-3 p-3 mb-4 bg-white d-inline-block shadow-sm">
+                <h5 class="m-0 fw-bold text-danger">Cálculos varios</h5>
+                <br> <h4 class="m-0 text-danger-emphasis">PERLA CITLALY ROMÁN UREÑA</h4>
+            </div>
+
+            <div class="mb-4">
+                <input type="number" class="form-control text-center border-danger-subtle" id="inputNumero" placeholder="Ingrese un número" min="0">
+            </div>
+
+            <div class="mb-4 w-50 mx-auto">
+                <select class="form-select text-center border-danger-subtle text-danger fw-semibold" id="opcionSelect" onchange="actualizarBoton()">
+                    <option value="primo">Es primo</option>
+                    <option value="par">Es par</option>
+                    <option value="factorial">Factorial</option>
+                    <option value="sumaPares">Suma pares (entre 1 y n)</option>
+                    <option value="sumaImpares">Suma impares (entre 1 y n)</option>
+                </select>
+            </div>
+
+            <div class="mb-5">
+                <h5 id="resultadoTexto" class="text-danger"><strong>Resultado:</strong> </h5>
+            </div>
+
+            <div>
+                <button type="button" class="btn btn-danger px-5 py-2 shadow-sm fw-bold" id="btnAccion" onclick="ejecutarOperacion()">Verificar</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="/js/calculos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
